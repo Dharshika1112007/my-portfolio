@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#302820">
+    <meta name="description" content="Dharshika R's interactive vintage scrapbook journal portfolio.">
+    <title>Dharshika R — A Journal of My Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Lora:wght@400;500;600&family=Playfair+Display:wght@500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <section class="cover-screen" id="cover-screen" aria-label="Journal cover">
+        <div class="cover-dust" aria-hidden="true"></div>
+        <header class="cover-heading">
+          <p>A LITTLE JOURNAL OF BECOMING</p>
+          <span>VIT CHENNAI <i>✦</i> PERSONAL COLLECTION <i>✦</i> VOL. 01</span>
+        </header>
+
+        <div class="book-stage" id="book-stage">
+          <div class="book-object" id="book-object">
+            <div class="page-block" aria-hidden="true"></div>
+            <div class="inside-paper" aria-hidden="true">
+              <span class="inside-ornament">❧</span>
+              <span class="inside-name">Dharshika R</span>
+              <span class="inside-annotation">A place for thoughts, ideas & beginnings</span>
+            </div>
+            <div class="welcome-leaf" id="welcome-leaf" aria-hidden="true">
+              <span>FIRST PAGE <i>✦</i></span>
+              <h2>Welcome to<br>my journal.</h2>
+              <p>I’m glad you’re here.</p>
+            </div>
+            <button class="front-cover" id="front-cover" type="button" aria-label="Open Dharshika's journal">
+              <span class="cover-front-face">
+                <span class="cover-inset"></span>
+                <span class="cover-topline">PERSONAL JOURNAL <i>·</i> VOL. 01</span>
+                <span class="cover-title">A JOURNAL<br>OF MY JOURNEY</span>
+                <span class="cover-author">Dharshika R</span>
+                <span class="cover-rule"></span>
+                <span class="cover-subtitle">Collected moments, little creations<br>& everything in between.</span>
+                <span class="cover-bottomline">VIT CHENNAI <i>✦</i> COMPUTER SCIENCE</span>
+
+                <span class="botanical botanical-one" aria-hidden="true"><i></i><b></b><em></em><small></small></span>
+                <span class="botanical botanical-two" aria-hidden="true"><i></i><b></b><em></em><small></small></span>
+                <span class="pressed-blossom blossom-one" aria-hidden="true">✿</span>
+                <span class="pressed-blossom blossom-two" aria-hidden="true">❀</span>
+                <span class="pressed-leaf" aria-hidden="true">❧</span>
+                <span class="postage-stamp" aria-hidden="true"><i>✦</i><b>VIT</b><small>CHENNAI</small></span>
+                <span class="paper-clip" aria-hidden="true"></span>
+
+                <span class="ribbon" aria-hidden="true">
+                  <i class="ribbon-vertical"></i><i class="ribbon-horizontal"></i>
+                  <i class="ribbon-loop loop-one"></i><i class="ribbon-loop loop-two"></i>
+                  <i class="ribbon-knot"></i>
+                </span>
+                <span class="wax-seal" aria-hidden="true"><b>D</b><i></i></span>
+              </span>
+              <span class="cover-inside-face" aria-hidden="true">
+                <span class="inside-frame"></span>
+                <span class="inside-mark">Ex libris<br><b>Dharshika R</b></span>
+                <span class="inside-leaf">❧</span>
+              </span>
+            </button>
+          </div>
+          <span class="book-shadow" aria-hidden="true"></span>
+        </div>
+
+        <button class="open-journal" id="open-journal" type="button">
+          <i></i> OPEN MY JOURNAL <span aria-hidden="true">↗</span>
+        </button>
+        <p class="cover-status" id="cover-status" aria-live="polite">PRESS TO TURN THE FIRST PAGE</p>
+        <span class="cover-corner-note" aria-hidden="true">KEEP THIS<br>PAGE SAFE <b>♡</b></span>
+      </section>
+
+      <main class="portfolio" id="portfolio" hidden>
+        <div class="portfolio-backdrop" aria-hidden="true">
+          <span></span><span></span>
+        </div>
+        <div class="journal">
+          <span class="journal-spine" aria-hidden="true"></span>
+          <header class="journal-header">
+            <button class="close-book" id="close-book" type="button" aria-label="Close journal and return to cover">↶ <span>cover</span></button>
+            <p>DHARSHIKA’S JOURNAL <i>✦</i> NOTES FROM THE MARGINS</p>
+            <span class="page-counter" id="page-counter">01 / 07</span>
+          </header>
+
+          <nav class="bookmark-nav" aria-label="Journal pages">
+            <button type="button" data-page="0" aria-current="page"><span>Welcome</span></button>
+            <button type="button" data-page="1"><span>About</span></button>
+            <button type="button" data-page="2"><span>Skills</span></button>
+            <button type="button" data-page="3"><span>Projects</span></button>
+            <button type="button" data-page="4"><span>Education</span></button>
+            <button type="button" data-page="5"><span>Achievements</span></button>
+            <button type="button" data-page="6"><span>Contact</span></button>
+          </nav>
+
+          <div class="page-stage" id="page-stage" aria-live="polite">
+            <section class="journal-page welcome-page is-active" data-page-content="0" aria-labelledby="welcome-title">
+              <div class="welcome-copy reveal">
+                <span class="eyebrow">A NOTE BEFORE YOU BEGIN</span>
+                <h1 id="welcome-title">Welcome to<br>my journal.</h1>
+                <p class="welcome-lede">Collected moments, little creations & everything in between.</p>
+                <p class="body-copy">Hello, I’m Dharshika — a Computer Science student, curious learner, and work-in-progress. This journal holds a few things I’ve been learning and making along the way.</p>
+                <span class="handwritten welcome-sign">Make yourself at home. <i>— Dharshika</i></span>
+              </div>
+              <div class="welcome-art" aria-hidden="true">
+                <span class="welcome-sun"></span>
+                <span class="welcome-bloom">✿</span>
+                <span class="welcome-vine">❧</span>
+                <span class="welcome-stamp">OPEN<br><b>✦</b><br>HERE</span>
+                <span class="taped-caption">THE STORY SO FAR</span>
+              </div>
+              <button class="pocket-toggle reveal-note" type="button" data-note-toggle="hidden-welcome-note" aria-expanded="false" aria-controls="hidden-welcome-note">Lift the little pocket ↗</button>
+              <p class="pocket-note" id="hidden-welcome-note" hidden>A journal is made one page at a time. Thanks for opening this one.</p>
+              <span class="page-margin-note handwritten">turn gently →</span>
+            </section>
+
+            <section class="journal-page about-page" data-page-content="1" aria-labelledby="about-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">A FEW WORDS ABOUT ME</span>
+                <h1 id="about-title">The person<br>behind the pages</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <div class="about-copy reveal">
+                <p class="handwritten hello-note">Hello, I’m Dharshika!</p>
+                <p class="body-copy">I’m a second-year BTech Computer Science student at VIT Chennai. I’m interested in learning new things and music, and I’m working towards placements.</p>
+                <p class="margin-note handwritten">Currently collecting ideas<br>and learning as I go. ✎</p>
+                <div class="sticker-row">
+                  <span class="interest-sticker draggable-sticker" style="--tilt:-4deg">Learning new things <b>✳</b></span>
+                  <span class="interest-sticker sticker-rose draggable-sticker" style="--tilt:3deg">Music <b>♫</b></span>
+                </div>
+                <span class="signature handwritten">Dharshika <i>♡</i></span>
+              </div>
+              <figure class="portrait-placeholder reveal">
+                <div class="portrait-illustration">
+                  <img class="profile-photo" src="./assets/dharshika-profile.png" alt="Portrait of Dharshika R" loading="lazy" decoding="async">
+                </div>
+                <figcaption class="handwritten">Dharshika R · VIT Chennai</figcaption>
+                <span class="washi-tape"></span>
+              </figure>
+              <span class="pressed-flower about-flower" aria-hidden="true">❀</span>
+            </section>
+
+            <section class="journal-page skills-page" data-page-content="2" aria-labelledby="skills-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">THINGS I’M LEARNING & MAKING</span>
+                <h1 id="skills-title">My little<br>toolkit</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <div class="skill-sheets">
+                <section class="skill-sheet reveal">
+                  <span class="category-stamp">PRACTICE NOTES</span>
+                  <h2>Ways I build</h2>
+                  <p class="body-copy">Areas I enjoy exploring and practising.</p>
+                  <div class="skill-labels">
+                    <span class="skill-label">Full-stack development <i>✦</i></span>
+                    <span class="skill-label">Vibe coding <i>✦</i></span>
+                  </div>
+                  <span class="paperclip-decoration" aria-hidden="true"></span>
+                </section>
+                <section class="language-sheet reveal">
+                  <span class="label-tab">LANGUAGE LABELS</span>
+                  <h2>Languages</h2>
+                  <ul>
+                    <li>Java <small>NO. 01</small></li>
+                    <li>Python <small>NO. 02</small></li>
+                    <li>C <small>NO. 03</small></li>
+                    <li>C++ <small>NO. 04</small></li>
+                  </ul>
+                  <p class="handwritten">Always room for<br>one more thing.</p>
+                </section>
+              </div>
+              <p class="skill-footnote handwritten">A work in progress — no scores, just curiosity.</p>
+            </section>
+
+            <section class="journal-page projects-page" data-page-content="3" aria-labelledby="projects-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">SELECTED WORK & EXPLORATIONS</span>
+                <h1 id="projects-title">Made along<br>the way</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <div class="project-list">
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid">
+                    <div class="project-illustration trip-art" aria-hidden="true"><span>✈</span><b>TRIP<br>NOTES</b><i>✦　↗　✦</i></div>
+                    <figcaption>PROJECT NOTE · 01</figcaption>
+                  </figure>
+                  <div class="project-copy">
+                    <span class="project-stamp">FIELD NOTES · 01</span>
+                    <h2><a href="https://github.com/Dharshika1112007/TravelBuddy-TripMate" target="_blank" rel="noopener noreferrer">TravelBuddy — TripMate <span aria-hidden="true">↗</span></a></h2>
+                    <p class="handwritten project-tagline">A shared journey, accounted for</p>
+                    <p class="body-copy">A full-stack trip expense manager for creating trips, inviting friends, recording shared expenses, calculating balances, splitting itemized restaurant bills with GST, and tracking settlements.</p>
+                    <div class="technology-tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span></div>
+                    <div class="project-links">
+                      <a href="https://github.com/Dharshika1112007/TravelBuddy-TripMate" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                      <a href="https://travelbuddy-tripmate-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid">
+                    <div class="project-illustration air-art" aria-hidden="true"><span>☼</span><b>air<br>& atmosphere</b><i>◌　◦　◌</i></div>
+                    <figcaption>PROJECT NOTE · 02</figcaption>
+                  </figure>
+                  <div class="project-copy">
+                    <span class="project-stamp">FIELD NOTES · 02</span>
+                    <h2><a href="https://github.com/Dharshika1112007/aerosense-ai" target="_blank" rel="noopener noreferrer">AeroSense AI <span aria-hidden="true">↗</span></a></h2>
+                    <p class="handwritten project-tagline">A window into the air around us</p>
+                    <p class="body-copy">A Flask-based environmental intelligence dashboard using Open-Meteo geocoding and air-quality APIs, with location search, a Leaflet map, pollutant data and timelines, forecasts, and transparent forecast evaluation.</p>
+                    <div class="project-links">
+                      <a href="https://github.com/Dharshika1112007/aerosense-ai" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                      <a href="https://aerosense-ai-inky.vercel.app" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid">
+                    <div class="project-illustration nexus-art" aria-hidden="true"><span>↗</span><b>ideas<br>in motion</b><i>— NEXUS —</i></div>
+                    <figcaption>PROJECT NOTE · 03</figcaption>
+                  </figure>
+                  <div class="project-copy">
+                    <span class="project-stamp">FIELD NOTES · 03</span>
+                    <h2><a href="https://github.com/Dharshika1112007/nexus-smart-route-suggestor" target="_blank" rel="noopener noreferrer">Nexus Move <span aria-hidden="true">↗</span></a></h2>
+                    <p class="handwritten project-tagline">An idea in motion</p>
+                    <p class="body-copy">“AI-powered predictive commuter and transit intelligence platform.”</p>
+                    <div class="project-links">
+                      <a href="https://github.com/Dharshika1112007/nexus-smart-route-suggestor" target="_blank" rel="noopener noreferrer">Repository ↗</a>
+                      <a href="https://dharshika1112007.github.io/nexus-move/" target="_blank" rel="noopener noreferrer">Live demo ↗</a>
+                    </div>
+                  </div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration nexus-art" aria-hidden="true"><span>◉</span><b>Neuro<br>Sync</b><i>— AI EXPLORATION —</i></div><figcaption>MAIN PROJECT · 04</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">MAIN PROJECT · 04</span><h2><a href="https://github.com/Dharshika1112007/NEUROSYNC" target="_blank" rel="noopener noreferrer">NeuroSync <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/NEUROSYNC" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration air-art" aria-hidden="true"><span>◈</span><b>PHISH<br>EYE</b><i>— DIGITAL SAFETY —</i></div><figcaption>MAIN PROJECT · 05</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">MAIN PROJECT · 05</span><h2><a href="https://github.com/Dharshika1112007/phish_eye" target="_blank" rel="noopener noreferrer">PHISH-EYE <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/phish_eye" target="_blank" rel="noopener noreferrer">Repository ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration trip-art" aria-hidden="true"><span>◫</span><b>Nostra</b><i>— WEB STORE —</i></div><figcaption>MAIN PROJECT · 06</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">MAIN PROJECT · 06</span><h2><a href="https://github.com/Dharshika1112007/nostra" target="_blank" rel="noopener noreferrer">Nostra <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/nostra" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/nostra/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration air-art" aria-hidden="true"><span>❧</span><b>Green<br>Den</b><i>— PLANT STORE —</i></div><figcaption>MAIN PROJECT · 07</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">MAIN PROJECT · 07</span><h2><a href="https://github.com/Dharshika1112007/Greenden_TailwindCSS" target="_blank" rel="noopener noreferrer">GreenDen <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/Greenden_TailwindCSS" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/Greenden_TailwindCSS/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration nexus-art" aria-hidden="true"><span>▣</span><b>Udemy<br>Clone</b><i>— COURSE UI —</i></div><figcaption>MAIN PROJECT · 08</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">MAIN PROJECT · 08</span><h2><a href="https://github.com/Dharshika1112007/Udemy_Clone" target="_blank" rel="noopener noreferrer">Udemy Clone <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/Udemy_Clone" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/Udemy_Clone/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration trip-art" aria-hidden="true"><span>⌖</span><b>Tripadvisor<br>Clone</b><i>— TRAVEL UI —</i></div><figcaption>SMALL PROJECT · 02</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">SMALL PROJECT · 02</span><h2><a href="https://github.com/Dharshika1112007/Tripadvisor_clone" target="_blank" rel="noopener noreferrer">Tripadvisor Clone <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/Tripadvisor_clone" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/Tripadvisor_clone/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration air-art" aria-hidden="true"><span>▧</span><b>Nature<br>Gallery</b><i>— IMAGE GALLERY —</i></div><figcaption>SMALL PROJECT · 03</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">SMALL PROJECT · 03</span><h2><a href="https://github.com/Dharshika1112007/Image_Gallery" target="_blank" rel="noopener noreferrer">Nature Image Gallery <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/Image_Gallery" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/Image_Gallery/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration nexus-art" aria-hidden="true"><span>☷</span><b>Registration<br>Form</b><i>— ACCOUNT UI —</i></div><figcaption>SMALL PROJECT · 04</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">SMALL PROJECT · 04</span><h2><a href="https://github.com/Dharshika1112007/Registration-form" target="_blank" rel="noopener noreferrer">Registration Form <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/Registration-form" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/Registration-form/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+                <article class="project-entry reveal">
+                  <figure class="project-polaroid"><div class="project-illustration trip-art" aria-hidden="true"><span>✉</span><b>Message<br>Box</b><i>— TEXT UTILITY —</i></div><figcaption>SMALL PROJECT · 05</figcaption></figure>
+                  <div class="project-copy"><span class="project-stamp">SMALL PROJECT · 05</span><h2><a href="https://github.com/Dharshika1112007/message-box" target="_blank" rel="noopener noreferrer">Message Box <span aria-hidden="true">↗</span></a></h2><div class="project-links"><a href="https://github.com/Dharshika1112007/message-box" target="_blank" rel="noopener noreferrer">Repository ↗</a><a href="https://dharshika1112007.github.io/message-box/" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div></div>
+                </article>
+              </div>
+            </section>
+
+            <section class="journal-page education-page" data-page-content="4" aria-labelledby="education-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">WHERE I AM IN MY LEARNING</span>
+                <h1 id="education-title">An ongoing<br>education</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <div class="education-path reveal" aria-hidden="true"><i></i><i></i><i></i></div>
+              <article class="admission-ticket reveal">
+                <div class="ticket-main">
+                  <span class="ticket-overline">ADMISSION · LEARNING IN PROGRESS</span>
+                  <h2>VIT Chennai</h2>
+                  <p class="ticket-course">BTech · Computer Science</p>
+                  <p>Second-year student</p>
+                  <span class="ticket-mark">STUDENT<br>CSE</span>
+                </div>
+                <div class="ticket-stub"><span>ENTRY</span><b>✦</b><small>NO DATE<br>PROVIDED</small></div>
+              </article>
+              <p class="education-note handwritten">One page at a time; the story is still unfolding.</p>
+            </section>
+
+            <section class="journal-page achievements-page" data-page-content="5" aria-labelledby="achievements-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">LEARNING MILESTONES</span>
+                <h1 id="achievements-title">Little marks<br>of progress</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <p class="achievements-intro body-copy">A few things I’ve learned and completed so far.</p>
+              <div class="certificate-stack">
+                <article class="certificate-paper reveal">
+                  <span class="certificate-flower" aria-hidden="true">✿</span>
+                  <div><small>CERTIFICATE · PYGAME</small><h2><a href="./assets/certificates/pygame-python-game-window.pdf" target="_blank" rel="noopener noreferrer">PyGame Certification <span aria-hidden="true">↗</span></a></h2></div>
+                  <b class="certificate-seal" aria-hidden="true">✓</b>
+                  <div class="certificate-actions">
+                    <a href="./assets/certificates/pygame-python-game-window.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                    <a href="./assets/certificates/pygame-python-game-window.pdf" download="Dharshika-R-PyGame-Certification.pdf">Download Certificate ↓</a>
+                    <button class="certificate-preview" type="button">Preview</button>
+                  </div>
+                </article>
+                <article class="certificate-paper reveal">
+                  <span class="certificate-flower" aria-hidden="true">✺</span>
+                  <div><small>CERTIFICATE · EMC</small><h2><a href="./assets/certificates/emc-1-day-ai-workshop.pdf" target="_blank" rel="noopener noreferrer">One-Day AI Workshop <span aria-hidden="true">↗</span></a></h2></div>
+                  <b class="certificate-seal" aria-hidden="true">✓</b>
+                  <div class="certificate-actions">
+                    <a href="./assets/certificates/emc-1-day-ai-workshop.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                    <a href="./assets/certificates/emc-1-day-ai-workshop.pdf" download="Dharshika-R-One-Day-AI-Workshop-Certificate.pdf">Download Certificate ↓</a>
+                    <button class="certificate-preview" type="button">Preview</button>
+                  </div>
+                </article>
+                <article class="certificate-paper reveal">
+                  <span class="certificate-flower" aria-hidden="true">❀</span>
+                  <div><small>CERTIFICATE · CPP BOOTCAMP</small><h2><a href="./assets/certificates/cpp-bootcamp.pdf" target="_blank" rel="noopener noreferrer">CPP Bootcamp <span aria-hidden="true">↗</span></a></h2></div>
+                  <b class="certificate-seal" aria-hidden="true">✓</b>
+                  <div class="certificate-actions">
+                    <a href="./assets/certificates/cpp-bootcamp.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                    <a href="./assets/certificates/cpp-bootcamp.pdf" download="Dharshika-R-CPP-Bootcamp-Certificate.pdf">Download Certificate ↓</a>
+                    <button class="certificate-preview" type="button">Preview</button>
+                  </div>
+                </article>
+                <article class="certificate-paper reveal">
+                  <span class="certificate-flower" aria-hidden="true">✦</span>
+                  <div><small>CERTIFICATE · HACKATHON</small><h2><a href="./assets/certificates/promptwars-x-nexus.pdf" target="_blank" rel="noopener noreferrer">Nexus PromptWars Hackathon <span aria-hidden="true">↗</span></a></h2></div>
+                  <b class="certificate-seal" aria-hidden="true">✓</b>
+                  <div class="certificate-actions">
+                    <a href="./assets/certificates/promptwars-x-nexus.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                    <a href="./assets/certificates/promptwars-x-nexus.pdf" download="Dharshika-R-Nexus-PromptWars-Hackathon-Certificate.pdf">Download Certificate ↓</a>
+                    <button class="certificate-preview" type="button">Preview</button>
+                  </div>
+                </article>
+                <article class="certificate-paper reveal">
+                  <span class="certificate-flower" aria-hidden="true">❦</span>
+                  <div><small>CERTIFICATE · HACKATHON</small><h2><a href="./assets/certificates/vmedithon-3.pdf" target="_blank" rel="noopener noreferrer">VMedithon 3.0 <span aria-hidden="true">↗</span></a></h2></div>
+                  <b class="certificate-seal" aria-hidden="true">✓</b>
+                  <div class="certificate-actions">
+                    <a href="./assets/certificates/vmedithon-3.pdf" target="_blank" rel="noopener noreferrer">View Certificate ↗</a>
+                    <a href="./assets/certificates/vmedithon-3.pdf" download="Dharshika-R-VMedithon-3-Certificate.pdf">Download Certificate ↓</a>
+                    <button class="certificate-preview" type="button">Preview</button>
+                  </div>
+                </article>
+              </div>
+              <p class="certificate-footnote">View a certificate in a new tab, download the original PDF, or preview it here.</p>
+            </section>
+
+            <section class="journal-page contact-page" data-page-content="6" aria-labelledby="contact-title" hidden>
+              <header class="page-heading reveal">
+                <span class="eyebrow">LEAVE A LITTLE NOTE</span>
+                <h1 id="contact-title">Let’s keep<br>in touch</h1>
+                <span class="heading-rule"></span>
+              </header>
+              <p class="contact-intro body-copy">I’m working towards placements and always glad to connect, learn, and talk about opportunities.</p>
+              <div class="letter-envelope reveal">
+                <div class="letter-sheet" id="letter-sheet">
+                  <span>DEAR FUTURE COLLABORATOR,</span>
+                  <p>Thanks for stopping by my journal. I’d love to hear from you.</p>
+                  <i>Warmly, <b>Dharshika</b></i>
+                </div>
+                <div class="envelope-face"><span class="envelope-flap"></span><button class="envelope-seal" type="button" aria-expanded="false" aria-controls="letter-sheet" aria-label="Open the letter">D</button></div>
+              </div>
+              <button class="envelope-toggle" type="button" aria-expanded="false" aria-controls="letter-sheet">Open the letter</button>
+              <div class="contact-details" aria-label="Direct contact details">
+                <a class="contact-note" href="mailto:dharshikar1112007@gmail.com" aria-label="Email Dharshika R at dharshikar1112007@gmail.com">
+                  <span class="contact-note-heading"><span>WRITE A NOTE</span><i aria-hidden="true">✉</i></span>
+                  <span class="contact-note-value">dharshikar1112007@gmail.com</span>
+                  <span class="contact-note-caption handwritten">Open in your email app</span>
+                </a>
+                <a class="contact-note" href="tel:+917305983717" aria-label="Call Dharshika R at +91 7305983717">
+                  <span class="contact-note-heading"><span>GIVE A RING</span><i aria-hidden="true">☎</i></span>
+                  <span class="contact-note-value">+91 7305983717</span>
+                  <span class="contact-note-caption handwritten">Open your phone dialer</span>
+                </a>
+                <a class="contact-note" href="https://www.linkedin.com/in/dharshika-r-21ab75395" target="_blank" rel="noopener noreferrer" aria-label="Open Dharshika R's LinkedIn profile">
+                  <span class="contact-note-heading"><span>FIND ME HERE</span><i aria-hidden="true">in</i></span>
+                  <span class="contact-note-value">LinkedIn</span>
+                  <span class="contact-note-caption handwritten">View my profile</span>
+                </a>
+              </div>
+              <div class="contact-links">
+                <a href="https://github.com/Dharshika1112007" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>
+                <a href="https://www.linkedin.com/in/dharshika-r-21ab75395" target="_blank" rel="noopener noreferrer">LinkedIn profile <span>↗</span></a>
+              </div>
+              <p class="contact-footnote">Email and phone open your mail app and dialer. No message form or backend is used.</p>
+            </section>
+          </div>
+
+          <footer class="journal-footer">
+            <button type="button" id="previous-page" aria-label="Previous journal page" disabled>← <span>previous</span></button>
+            <span class="footer-mark">NOTES, IDEAS & LITTLE BEGINNINGS <i>✦</i></span>
+            <button type="button" id="next-page" aria-label="Next journal page"><span>next</span> →</button>
+          </footer>
+          <span class="page-curl" aria-hidden="true"></span>
+        </div>
+      </main>
+    </div>
+    <dialog class="certificate-lightbox" id="certificate-lightbox" aria-labelledby="certificate-lightbox-title">
+      <div class="certificate-lightbox-bar">
+        <h2 id="certificate-lightbox-title">Certificate</h2>
+        <div class="certificate-lightbox-actions">
+          <a id="certificate-lightbox-open" href="./assets/certificates/pygame-python-game-window.pdf" target="_blank" rel="noopener noreferrer">Open PDF <span aria-hidden="true">↗</span></a>
+          <button id="certificate-lightbox-close" type="button" aria-label="Close certificate preview">Close ×</button>
+        </div>
+      </div>
+      <iframe id="certificate-lightbox-frame" title="Certificate PDF preview"></iframe>
+    </dialog>
+  </body>
+</html>
